@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prince Otegbulu</title>
+<meta name="description" content="Prince Otegbulu’s website: friends, faith, basketball, volleyball and research, strung across a city you can walk.">
+<meta name="robots" content="noimageindex">
+<meta property="og:title" content="Prince Otegbulu"><meta property="og:type" content="website"><meta property="og:url" content="https://princeote.github.io/yorknew/">
+<meta property="og:description" content="Friends, faith, basketball, volleyball and research, strung across a city you can walk."><meta property="og:image" content="https://princeote.github.io/yorknew/images/night.webp">
+<meta name="theme-color" content="#091226"><link rel="icon" href="data:,">
+<meta name="referrer" content="no-referrer">
+<link rel="preload" as="image" href="images/night.webp">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="on-roof">
+<a class="skip" href="#more">Skip to a list of everything</a>
+<header id="bar">
+ <a class="me" href="#">Prince Otegbulu</a>
+ <nav aria-label="Main">
+  <a class="keep" href="#friends" data-nav="friends">Friends</a><a href="#yorknew" data-nav="yorknew">Yorknew</a><a href="#about" data-nav="about">About me</a><a class="keep second" href="#contact" data-nav="contact">Contact</a>
+ </nav>
+ <button class="round" data-act="sound" aria-pressed="false" aria-label="Play the city’s music"><i data-i="mute"></i></button>
+ <a class="round" href="#more" aria-label="Everything on this site"><i data-i="menu"></i></a>
+</header>
+<main>
+ <section id="roof" aria-label="On the roof">
+  <img class="paint" src="images/night.webp" width="1672" height="941" alt="">
+  <div class="shade"></div>
+  <div class="hang"></div>
+  <div class="intro">
+   <h1>Prince Otegbulu</h1>
+   <div><p>Why not strive for perfection?</p><p id="strung"></p>
+   <div class="go"><a class="btn big" href="#yorknew">Pull up a seat</a><a class="btn plain big" href="#friends">Meet my friends</a></div></div>
+  </div>
+ </section>
+ <section id="friends" hidden aria-labelledby="friendsTitle"></section>
+ <section id="city" hidden aria-label="Yorknew, a city you can walk through">
+  <canvas id="view" tabindex="0" aria-label="Yorknew in 3D. Drag to look, scroll or use the arrow keys to walk, and press 1 to 8 to follow a string of photos."></canvas>
+  <div id="still"></div>
+  <div id="tags"></div>
+  <div id="cover"><p>Yorknew</p></div>
+  <div id="hud"></div>
+ </section>
+</main>
+<dialog id="sheet" aria-labelledby="pageTitle"><div class="strip"><button class="btn plain" data-act="back"><i data-i="left"></i> Back</button><button class="round" data-act="close" aria-label="Close this page"><i data-i="close"></i></button></div><div id="page"></div></dialog>
+<dialog id="viewer" aria-labelledby="photoTitle"></dialog>
+<div id="toast" role="status"></div>
+<noscript><div class="nojs"><h1>Prince Otegbulu</h1><p>California Academy of Mathematics and Science, class of 2028. Nigerian. I follow Jesus, captain the CAMS basketball team, play volleyball, and research neurological disease.</p><p>The rest of this site, including my contact page, needs JavaScript.</p></div></noscript>
+<script src="photos/memories.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
