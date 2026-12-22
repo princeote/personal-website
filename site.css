@@ -138,11 +138,12 @@ dialog::backdrop{background:#050b1a}
 .shot{margin:0}.shot img{width:100%;border-radius:3px}.shot a{display:block}.shot a:hover img{filter:brightness(1.07)}
 .shot figcaption{font-size:14px;padding-top:8px;color:var(--soft)}
 .shot.tall img{max-height:min(78vh,860px);width:auto;margin-left:auto}
-.row{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0}
-.row .shot{flex:1 1 200px;max-width:460px}.row .shot img{height:clamp(210px,24vw,330px);object-fit:cover}
-.row.small .shot{flex-basis:150px}.row.small .shot img{height:clamp(160px,17vw,240px)}
+/* Photos in a row share one height and keep their own shape, so nobody gets cropped. --a is width over height. */
+.row{--h:clamp(190px,25vw,380px);display:flex;flex-wrap:wrap;gap:10px;margin:34px 0}
+.row .shot{flex:var(--a) 1 calc(var(--a)*var(--h));max-width:calc(var(--a)*var(--h)*var(--most,1.25))}.row .shot img{height:auto;aspect-ratio:var(--a);object-fit:cover}
+.row.small{--h:clamp(190px,20vw,300px)}
 .row.rail{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--side)*-1);padding:4px var(--side) 18px;scroll-snap-type:x proximity}
-.row.rail .shot{flex:none;scroll-snap-align:center;max-width:none}.row.rail .shot img{height:min(66vh,640px);width:auto;max-width:86vw}
+.row.rail .shot{flex:none;scroll-snap-align:center;max-width:none}.row.rail .shot img{height:min(66vh,640px,calc(86vw/var(--a)));width:auto}
 .facts{margin:0}.facts div{display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:0 22px;padding:15px 0;border-top:1px solid var(--line)}
 .facts dt{color:var(--soft);font-size:16px}.facts dd{margin:0}.facts strong{display:block;line-height:1.35}.facts dd span{display:block;font-size:16px;color:var(--soft);line-height:1.5}
 .next{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;margin-top:46px;padding-top:20px;border-top:1.5px solid var(--line)}
@@ -226,7 +227,7 @@ input[type=range]{flex:1;min-width:0;height:44px;accent-color:var(--mark);backgr
  .go .btn{flex:1;padding:0 12px;font-size:17px}
  .paths{flex-direction:column;align-items:stretch;gap:2px}.paths [role=group] a{flex:1;justify-content:center;padding:0 8px;font-size:15px}.jump{margin-left:calc(var(--side)*-1);padding-left:calc(var(--side) - 10px)}
  .facts div{grid-template-columns:1fr}.facts dt{font-size:14px}
- .row .shot{flex-basis:44%}
+ .row,.row.small{--h:140px;--most:1.65}
  .string figcaption{font-size:13px}
 }
 @media(max-height:480px) and (min-width:560px){
@@ -266,7 +267,6 @@ input[type=range]{flex:1;min-width:0;height:44px;accent-color:var(--mark);backgr
 .shot.hero{margin:22px 0 34px}.shot.hero img{width:100%;max-height:78vh;object-fit:cover;object-position:50% 30%}
 @media(max-width:620px){.walk svg{display:none}.walk{padding:0 14px;min-height:48px}.feet{gap:6px}.feet .round{width:44px;height:44px}}
 .split.plain{align-items:center;margin-bottom:clamp(36px,6vw,80px)}.split.plain h3{font-size:clamp(26px,3vw,42px);line-height:1.08;letter-spacing:-.035em;margin:0 0 14px}.split.plain .shot{margin:0}.split.plain .shot img{width:100%;height:auto}.look-research #pageTitle{margin-bottom:clamp(24px,4vw,48px)}
-.row.small .shot img{object-position:50% 22%}
 /* The wires run past both edges on purpose. Clip them so a phone cannot scroll sideways. */
 #friends{overflow-x:clip}
 /* Somebody is talking */
