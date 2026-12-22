@@ -1,6 +1,6 @@
 # Prince Otegbulu
 
-My website: https://princeote.github.io/yorknew/
+My website: https://princeote.github.io/personal-website/
 
 Friends, faith, basketball, volleyball and research, strung across Yorknew, a city you can walk.
 
