@@ -17,9 +17,10 @@
 <header id="bar">
  <a class="me" href="#">Prince Otegbulu</a>
  <nav aria-label="Main">
-  <a class="keep" href="#friends" data-nav="friends">Friends</a><a href="#yorknew" data-nav="yorknew">Yorknew</a><a href="#about" data-nav="about">About me</a><a class="keep second" href="#contact" data-nav="contact">Contact</a>
+  <a class="keep" href="#friends" data-nav="friends">Friends</a><a href="#elevenlight" data-nav="elevenlight">Elevenlight</a><a href="#about" data-nav="about">About me</a><a class="keep second" href="#contact" data-nav="contact">Contact</a>
  </nav>
  <button class="round" data-act="sound" aria-pressed="false" aria-label="Play the city’s music"><i data-i="mute"></i></button>
+ <button class="round" data-act="settings" aria-expanded="false" aria-controls="settings" aria-label="Settings"><i data-i="gear"></i></button>
  <a class="round" href="#more" aria-label="Everything on this site"><i data-i="menu"></i></a>
 </header>
 <main>
@@ -30,15 +31,16 @@
   <div class="intro">
    <h1>Prince Otegbulu</h1>
    <div><p>Why not strive for perfection?</p><p id="strung"></p>
-   <div class="go"><a class="btn big" href="#yorknew">Pull up a seat</a><a class="btn plain big" href="#friends">Meet my friends</a></div></div>
+   <div class="go"><a class="btn big" href="#elevenlight">Pull up a seat</a><a class="btn plain big" href="#friends">Meet my friends</a></div></div>
   </div>
  </section>
  <section id="friends" hidden aria-labelledby="friendsTitle"></section>
- <section id="city" hidden aria-label="Yorknew, a city you can walk through">
-  <canvas id="view" tabindex="0" aria-label="Yorknew in 3D. Drag to look, scroll or use the arrow keys to walk, and press 1 to 8 to follow a string of photos."></canvas>
+ <section id="city" hidden aria-label="Elevenlight, a city you can walk through">
+  <canvas id="view" tabindex="0" aria-label="Elevenlight in 3D. Drag to look. Walk with W A S D, by scrolling, or by clicking the ground. Press 1 to 8 to follow a string of photos."></canvas>
   <div id="still"></div>
   <div id="tags"></div>
-  <div id="cover"><p>Yorknew</p></div>
+  <div id="cover"><div><p>Elevenlight</p><progress max="1" value="0" aria-label="Loading Elevenlight"></progress><span></span></div></div>
+  <div id="lens" hidden></div>
   <div id="hud"></div>
  </section>
 </main>
